@@ -1,19 +1,19 @@
-## LearnTrack
+# LearnTrack
 
 An Academic Database Management Project
 
 LearnTrack is a database project developed as part of my CS50 SQL coursework.
 
-# Project Overview
+## Project Overview
 
 The project focuses on organizing academic information, including students, courses, and enrolments, through a structured database system.
 
-# Technologies
+## Technologies
 
 * SQL
 * SQLite (if used)
 
-# Key Learning Areas
+## Key Learning Areas
 
 * Relational database concepts
 * Database design
@@ -21,7 +21,7 @@ The project focuses on organizing academic information, including students, cour
 * Data organization and management
 * Problem-solving
 
-# Project Background
+## Project Background
 
 Developed as an educational project during my journey of learning database management and SQL through CS50.
 
